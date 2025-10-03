@@ -33,7 +33,7 @@ def manager_suplies(event):
         pyautogui.press("F1")
     if event.is_set(): return 
     else:
-        if not pixel_mathes_color(LIFE_REGION, 60, LIFE_COLOR):
+        if not pixel_mathes_color(LIFE_REGION, 70, LIFE_COLOR):
             print("vida 60")
             pyautogui.press("F3")
         if event.is_set(): return 
